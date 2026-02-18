@@ -1,4 +1,6 @@
-@use "./variables";
+@use "./variables" as *;
+@use "./fonts";
 @use "./reset";
 @use "./base";
 @use "./layout";
+@use "./typography";
