@@ -4,6 +4,14 @@
 	width: 100%;
 }
 
+.section-padding-global {
+	padding: 3rem 0;
+
+	@media screen and (max-width: $tablet) {
+		padding: 2rem 0;
+	}
+}
+
 .container {
 	width: 100%;
 	max-width: $container-max-width;

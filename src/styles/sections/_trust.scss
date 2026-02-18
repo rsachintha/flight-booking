@@ -1,0 +1,41 @@
+@use "../variables" as *;
+
+.trust__wrapper {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 3rem;
+}
+
+.trust__marqueeWrapper {
+	width: 100%;
+}
+
+.trust__marqueeViewport {
+	width: 100%;
+	overflow: hidden;
+	position: relative;
+}
+
+.trust__marqueeTrack {
+	display: flex;
+	width: max-content;
+	will-change: transform;
+	transform: translate3d(0, 0, 0);
+	align-items: center;
+}
+
+.trust__logo {
+	flex: 0 0 auto;
+	display: grid;
+	place-items: center;
+}
+
+.trust__logo img {
+	height: 5rem;
+	width: auto;
+	object-fit: contain;
+	opacity: 0.9;
+	user-select: none;
+	pointer-events: none;
+}
