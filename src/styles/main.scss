@@ -4,3 +4,7 @@
 @use "./base";
 @use "./layout";
 @use "./typography";
+
+//components
+@use "./components/header";
+@use "./components/footer";

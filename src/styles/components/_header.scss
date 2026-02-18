@@ -1,0 +1,154 @@
+@use "../variables" as *;
+
+.header {
+	padding: 1.25rem 0;
+	position: sticky;
+	top: 0;
+}
+
+.header__bar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1.5rem;
+	background-color: $secondary-bg;
+	color: $secondary-text;
+	border-radius: 999px;
+	padding: 0.75rem;
+}
+
+.header__logoWrapper {
+	padding-left: 0.75rem;
+	text-decoration: none;
+	color: $secondary-text;
+}
+
+.logo {
+	font-size: 1.5rem;
+	font-weight: 500;
+}
+
+.header__navLinksWrapper {
+	display: flex;
+	gap: 0.25rem;
+}
+
+.header__navLink {
+	color: $secondary-text;
+	font-size: 1rem;
+	opacity: 0.7;
+	text-decoration: none;
+	padding: 0.8rem 1rem;
+	transition: all;
+	transition-timing-function: ease-out;
+	transition-duration: 0.3s;
+
+	&:hover {
+		color: $secondary-text;
+		opacity: 1;
+	}
+}
+
+.header__btnWrapper {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.header__cta {
+	font-size: 1rem;
+	font-weight: 700;
+	color: $primary-text;
+	background-color: $primary-bg;
+	border-radius: 999px;
+	padding: 0.75rem 1.5rem;
+	transition: all;
+	transition-timing-function: ease-out;
+	transition-duration: 0.3s;
+
+	&:hover {
+		opacity: 0.7;
+	}
+}
+
+.header__menuBtn {
+	display: none;
+	width: 2.5rem;
+	height: 2.5rem;
+	border-radius: 999px;
+	background: rgba(255, 255, 255, 0.12);
+
+	&:focus-visible {
+		outline: 3px solid rgba(255, 255, 255, 0.35);
+		outline-offset: 2px;
+	}
+}
+
+.header__menuIcon {
+	width: 1.1rem;
+	height: 2px;
+	background: $secondary-text;
+	display: inline-block;
+	position: relative;
+
+	&::before,
+	&::after {
+		content: "";
+		position: absolute;
+		left: 0;
+		width: 1.1rem;
+		height: 2px;
+		background: $secondary-text;
+	}
+
+	&::before {
+		top: -6px;
+	}
+	&::after {
+		top: 6px;
+	}
+}
+
+@media (max-width: $tablet) {
+	.header__navLinksWrapper {
+		display: none;
+	}
+
+	.header__menuBtn {
+		display: inline-grid;
+		place-items: center;
+	}
+}
+
+@media (max-width: $mobile) {
+	.header {
+		padding: 0;
+	}
+	.header .container {
+		padding: 0;
+	}
+
+	.header__bar {
+		border-radius: 0;
+		padding: 0.5rem;
+	}
+
+	.header__cta {
+		font-size: 0.875rem;
+		padding: 0.5rem 1rem;
+	}
+
+	.header__menuBtn {
+		width: 2rem;
+		height: 2rem;
+	}
+
+	.header__menuIcon {
+		width: 0.875rem;
+
+		&::before,
+		&::after {
+			width: 0.875rem;
+		}
+	}
+}
