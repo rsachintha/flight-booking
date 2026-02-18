@@ -75,8 +75,8 @@ const Hero = () => {
 	];
 
 	return (
-		<div className="section section-padding-global">
-			<div className="container">
+		<div className="section is__heroSection">
+			<div className="container is__heroContainer">
 				<div className="home__heroWrapper">
 					{/*
 					  CROSSFADE: All slides are absolutely stacked on top of each other.
